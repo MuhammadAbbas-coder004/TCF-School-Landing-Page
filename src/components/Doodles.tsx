@@ -1,44 +1,5 @@
 import React from 'react';
 
-export const RoyalCentralLogo: React.FC<{ className?: string }> = ({ className = '' }) => (
-  <a
-    href="#top"
-    className={`inline-flex items-center gap-2.5 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F4D343] ${className}`}
-    aria-label="Royal Central School Home"
-  >
-    {/* Geometric 4-point crest emblem */}
-    <svg
-      width="32"
-      height="32"
-      viewBox="0 0 36 36"
-      fill="none"
-      aria-hidden="true"
-      className="shrink-0"
-    >
-      <path
-        d="M18 3L21 13.5L31.5 16.5L21 19.5L18 30L15 19.5L4.5 16.5L15 13.5L18 3Z"
-        stroke="currentColor"
-        strokeWidth="2.2"
-        strokeLinejoin="round"
-      />
-      <circle cx="18" cy="16.5" r="2.2" fill="currentColor" />
-      <path
-        d="M11 9.5L13 11.5M25 9.5L23 11.5M11 23.5L13 21.5M25 23.5L23 21.5"
-        stroke="currentColor"
-        strokeWidth="1.8"
-        strokeLinecap="round"
-      />
-    </svg>
-    <span className="font-display text-[11px] leading-[1.05] tracking-[0.06em] uppercase">
-      ROYAL
-      <br />
-      CENTRAL
-      <br />
-      SCHOOL
-    </span>
-  </a>
-);
-
 export const LightningBoltDoodle: React.FC<{ className?: string }> = ({ className = '' }) => (
   <svg
     viewBox="0 0 76 76"

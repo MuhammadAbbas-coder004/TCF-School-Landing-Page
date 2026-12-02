@@ -117,3 +117,62 @@
     }
   }
 }
+
+/* Hero heading sizing restored to the original large, bold display treatment. */
+.hero-heading-primary,
+.hero-heading-secondary {
+  margin: 0;
+  font-family: "Anton", Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: clamp(2.5rem, 12.5vw, 4rem);
+  font-weight: 700;
+  line-height: 0.88;
+  letter-spacing: -0.01em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .hero-heading-primary,
+  .hero-heading-secondary {
+    font-size: clamp(5rem, 11vw, 6.25rem);
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-heading-primary,
+  .hero-heading-secondary {
+    font-size: clamp(6.25rem, 9.5vw, 7.25rem);
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero-heading-primary,
+  .hero-heading-secondary {
+    font-size: 7.25rem;
+  }
+}
+
+.foundation-logo {
+  height: 3rem;
+  font-size: 5rem;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.hero-heading-secondary {
+  margin-top: 1.25rem;
+}
+
+.hero-bolt {
+  margin-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .hero-heading-secondary {
+    margin-top: 1.5rem;
+  }
+
+  .hero-bolt {
+    margin-right: 1.25rem;
+  }
+}

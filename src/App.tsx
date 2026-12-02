@@ -14,22 +14,22 @@ gsap.registerPlugin(ScrollTrigger);
 
 const QUATREFOIL_CARDS = [
   {
-    src: '/images/student-sunhat.jpg',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2FTCF-Run-Schools-1024x683.jpg&w=640&q=75',
     alt: 'Young girl in a yellow sunhat smiling warmly',
     bg: '#EDE6DA',
   },
   {
-    src: '/images/student-backpack.jpg',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fmodel-1-r-1024x683.jpg&w=640&q=75',
     alt: 'Smiling boy in a green shirt and orange backpack',
     bg: '#C62828',
   },
   {
-    src: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fmodel-4-r-1024x683.jpg&w=640&q=75',
     alt: 'Young student reading and learning with colorful books',
     bg: '#9ED2E6',
   },
   {
-    src: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fcharacter-s.jpg&w=750&q=75',
     alt: 'Students jumping and celebrating outdoors under blue sky',
     bg: '#8EC5E8',
   },
@@ -37,22 +37,22 @@ const QUATREFOIL_CARDS = [
 
 const EXPERIENCE_CARDS = [
   {
-    src: '/images/exp-microscope.jpg',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fdlp-intro-sc-1024x683.jpg&w=640&q=75',
     alt: 'Student looking through a science microscope',
     bg: '#226341',
   },
   {
-    src: '/images/exp-walking.jpg',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fdlp-2-2048x1365.jpg&w=750&q=75',
     alt: 'Three students with backpacks walking together on campus',
     bg: '#D8D2C5',
   },
   {
-    src: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=80',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fsites%2Ftcfpk.com%2Fuploads%2Fchild-1024x684.jpg&w=640&q=75',
     alt: 'Student creating hands-on arts and crafts',
     bg: '#D94620',
   },
   {
-    src: 'https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=700&q=80',
+    src: 'https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fdlp-computer-lab-1024x683.jpg&w=640&q=75',
     alt: 'Child exploring nature outdoors in a sunny field',
     bg: '#A5C878',
   },
@@ -224,7 +224,7 @@ export function App() {
         {/* Flat contrast scrim — no gradients */}
         <div className="absolute inset-0 bg-black/20" aria-hidden="true" />
 
-        <div className="mx-auto w-full max-w-[1280px]">
+        <div className="mx-auto w-full max-w-[1280px] relative z-20">
           <Navbar />
         </div>
 
@@ -232,12 +232,12 @@ export function App() {
           <div className="relative inline-flex flex-col items-center text-center">
             <div className="relative flex items-center justify-center">
               <LightningBoltDoodle className="hero-bolt w-9 h-9 sm:w-14 sm:h-14 md:w-16 md:h-16 mr-1 sm:mr-2 -mt-1 sm:-mt-2 shrink-0" />
-              <h1 className="hero-animate whitespace-nowrap font-display text-[2.5rem] sm:text-[5rem] md:text-[6.25rem] lg:text-[7.25rem] leading-[0.88] tracking-[-0.01em] text-white uppercase">
+              <h1 className="hero-animate hero-heading-primary font-display text-white uppercase">
                 BE YOURSELF.
               </h1>
             </div>
-            <p className="hero-animate whitespace-nowrap font-display text-[2.5rem] sm:text-[5rem] md:text-[6.25rem] lg:text-[7.25rem] leading-[0.88] tracking-[-0.01em] text-[#F4D343] uppercase mt-1">
-              BECOME MORE.
+            <p className="hero-animate hero-heading-secondary font-display text-[#F4D343] uppercase mt-1">
+              BECOME MORE .
             </p>
           </div>
         </div>
@@ -264,7 +264,7 @@ export function App() {
             </div>
             <div className="lg:col-span-5 lg:pt-1">
               <p className="influence-animate text-[14px] sm:text-[15px] leading-[1.55] text-[#2B2927]">
-                The Royal Central School embraces and honors your true self and your
+                The Citizens Foundation School embraces and honors your true self and your
                 future potential. Here, you will discover your identity before anyone
                 dictates who you ought to be. You will uncover your passions, identify
                 your strengths, and chart your path forward.
@@ -310,8 +310,8 @@ export function App() {
           <YellowFlowerDoodle className="flower-doodle pointer-events-none absolute -top-6 right-2 w-12 h-12 sm:-top-8 sm:right-10 sm:w-16 sm:h-16 md:w-20 md:h-20" />
 
           <div className="flex flex-col items-center text-center">
-            <p className="dreams-animate font-display text-xs sm:text-sm tracking-[0.08em] text-[#5E1A6B] uppercase">
-              THIS SCHOOL TRULY CARE
+            <p className="dreams-animate text-balance text-center font-display text-xs sm:text-sm tracking-[0.08em] text-[#5E1A6B] uppercase">
+              THIS SCHOOL TRULY CARES
             </p>
             <h2 className="dreams-animate mt-3 sm:mt-4 font-display text-[2.8rem] sm:text-[4.25rem] md:text-[5.5rem] leading-[0.94] text-[#5E1A6B] uppercase">
               FOR YOU.
@@ -331,7 +331,7 @@ export function App() {
         className="relative min-h-[400px] sm:min-h-[520px] md:min-h-[600px] flex items-end justify-center overflow-hidden bg-[#242826]"
       >
         <img
-          src="/images/classroom-students.jpg"
+          src="https://www.tcf-uk.org/_next/image?url=https%3A%2F%2Fmedia.tcfglobal.org%2Fus%2Fmodel-5-r-1024x683.jpg&w=640&q=75"
           alt="Three diverse students collaborating warmly at a classroom desk"
           loading="lazy"
           className="absolute inset-0 h-full w-full object-cover object-center"
@@ -389,7 +389,7 @@ export function App() {
       <footer className="bg-[#F4D343] paper-grain border-t border-[#2B2927]/15 px-5 py-8 sm:px-10">
         <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
           <p className="font-display text-lg tracking-wide text-[#862D18] uppercase">
-            Royal Central School
+            The Citizens Foundation School
           </p>
           <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-5 text-xs font-semibold tracking-wider text-[#2B2927] uppercase">
             <a href="#influence" className="hover:text-[#862D18] transition-colors">
@@ -406,7 +406,7 @@ export function App() {
             </a>
           </nav>
           <p className="text-xs text-[#2B2927]/80">
-            © {new Date().getFullYear()} Royal Central School
+            © {new Date().getFullYear()} The Citizens Foundation School
           </p>
         </div>
       </footer>

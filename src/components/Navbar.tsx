@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { RoyalCentralLogo } from './Doodles';
 
 const NAV_LINKS = [
   { label: 'Home', href: '#top' },
@@ -116,7 +115,17 @@ export const Navbar: React.FC = () => {
   return (
     <>
       <header className="relative z-20 flex items-center justify-between px-5 pt-5 sm:px-8 sm:pt-7 md:px-11 md:pt-8">
-        <RoyalCentralLogo />
+        <a
+          href="#top"
+          aria-label="Home"
+          className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F4D343]"
+        >
+          <img
+            src="/images/logo.svg"
+            alt="The Citizens Foundation"
+            className="foundation-logo block w-[17rem] max-w-[60vw] h-auto overflow-visible object-contain"
+          />
+        </a>
 
         <div className="flex items-center gap-2.5 sm:gap-3">
           <button
@@ -171,7 +180,17 @@ export const Navbar: React.FC = () => {
           >
             <div className="flex items-center justify-between border-b border-[#2B2927]/15 pb-5">
               <span className="font-display text-xl tracking-wide text-[#862D18] uppercase">
-                Royal Central School
+                  <a
+          href="#top"
+          aria-label="Home"
+          className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F4D343]"
+        >
+          <img
+            src="/images/logo.svg"
+            alt="The Citizens Foundation"
+            className="foundation-logo block w-[17rem] max-w-[60vw] h-auto overflow-visible object-contain"
+          />
+        </a>
               </span>
               <button
                 type="button"
@@ -202,7 +221,7 @@ export const Navbar: React.FC = () => {
               <p className="font-semibold uppercase tracking-wider text-[#862D18]">
                 Admissions &amp; Campus
               </p>
-              <p className="mt-1">admissions@royalcentralschool.edu</p>
+              <p className="mt-1">info@tcf-uk.org</p>
             </div>
           </nav>
         </div>
@@ -221,9 +240,17 @@ export const Navbar: React.FC = () => {
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[11px] font-bold tracking-[0.08em] text-[#862D18] uppercase">
-              Royal Central School
-            </p>
+                <a
+          href="#top"
+          aria-label="Home"
+          className="inline-flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F4D343]"
+        >
+          <img
+            src="/images/logo.svg"
+            alt="The Citizens Foundation"
+            className="foundation-logo block w-[17rem] max-w-[60vw] h-auto overflow-visible object-contain"
+          />
+        </a>
             <h2 className="mt-1 font-display text-3xl text-[#2B2927] uppercase">
               Portal Login
             </h2>
@@ -252,7 +279,7 @@ export const Navbar: React.FC = () => {
               required
               value={loginEmail}
               onChange={(e) => setLoginEmail(e.target.value)}
-              placeholder="name@royalcentralschool.edu"
+              placeholder="info@tcf-uk.org"
               className="mt-1.5 w-full rounded-lg border-2 border-[#2B2927]/25 bg-white px-3.5 py-2.5 text-sm text-[#2B2927] focus:border-[#862D18] focus:outline-none"
             />
           </div>
