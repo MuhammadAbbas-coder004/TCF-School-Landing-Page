@@ -386,28 +386,38 @@ export function App() {
       </section>
 
       {/* MINIMAL FLAT FOOTER MATCHING PALETTE */}
-      <footer className="bg-[#F4D343] paper-grain border-t border-[#2B2927]/15 px-5 py-8 sm:px-10">
-        <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
-          <p className="font-display text-lg tracking-wide text-[#862D18] uppercase">
-            The Citizens Foundation School
-          </p>
-          <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-5 text-xs font-semibold tracking-wider text-[#2B2927] uppercase">
-            <a href="#influence" className="hover:text-[#862D18] transition-colors">
-              Philosophy
+      <footer className="bg-[#226341] border-t border-white/10 px-5 py-8 sm:px-10 sm:py-10">
+        <div className="mx-auto grid max-w-[1280px] grid-cols-1 items-center gap-8 text-center sm:grid-cols-[1fr_auto_1fr] sm:text-left">
+          <img
+            src="/images/logo.svg"
+            alt="The Citizens Foundation"
+            className="h-16 w-auto max-w-[18rem] justify-self-center object-contain brightness-0 invert sm:h-18 sm:justify-self-start"
+          />
+
+          <nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-5 text-xs font-semibold tracking-[0.08em] text-white uppercase">
+            <a href="#influence" className="transition-opacity hover:opacity-70">Philosophy</a>
+            <a href="#dreams" className="transition-opacity hover:opacity-70">Dreams</a>
+            <a href="#community" className="transition-opacity hover:opacity-70">Community</a>
+            <a href="#experiences" className="transition-opacity hover:opacity-70">Experiences</a>
+          </nav>
+
+          <nav aria-label="Social media" className="flex items-center justify-center gap-4 text-white sm:justify-end">
+            <a href="#" aria-label="Facebook" className="transition-opacity hover:opacity-70">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 8.5V6.9c0-.8.5-1 1-1h2.6V2.2h-3.6C11.2 2.2 10 4.4 10 6.7v1.8H7.5v4H10V22h4.5V12.5h3.1l.5-4h-3.6Z" /></svg>
             </a>
-            <a href="#dreams" className="hover:text-[#862D18] transition-colors">
-              Dreams
+            <a href="#" aria-label="Instagram" className="transition-opacity hover:opacity-70">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
             </a>
-            <a href="#community" className="hover:text-[#862D18] transition-colors">
-              Community
+            <a href="#" aria-label="Twitter / X" className="transition-opacity hover:opacity-70">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.5L6.3 22H3.1l7.3-8.4L2.8 2h6.5l4.4 5.8L18.9 2Zm-1.1 17.9h1.7L8.1 4H6.3l11.5 15.9Z" /></svg>
             </a>
-            <a href="#experiences" className="hover:text-[#862D18] transition-colors">
-              Experiences
+            <a href="#" aria-label="YouTube" className="transition-opacity hover:opacity-70">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" /></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" className="transition-opacity hover:opacity-70">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.3 7.8H1.6V22h3.7V7.8ZM3.5 2A2.2 2.2 0 1 0 3.5 6.4 2.2 2.2 0 0 0 3.5 2ZM22.4 13.7c0-4.3-2.3-6.3-5.3-6.3a4.6 4.6 0 0 0-4.2 2.3V7.8H9.2V22h3.7v-7c0-1.8.4-3.6 2.6-3.6 2.2 0 2.3 2.1 2.3 3.7V22h3.7l.9-8.3Z" /></svg>
             </a>
           </nav>
-          <p className="text-xs text-[#2B2927]/80">
-            © {new Date().getFullYear()} The Citizens Foundation School
-          </p>
         </div>
       </footer>
     </div>
